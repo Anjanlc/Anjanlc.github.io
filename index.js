@@ -222,7 +222,7 @@ contactForm.addEventListener('submit', function(e) {
     btnLoader.classList.remove('hidden');
     submitBtn.disabled = true;
     
-    emailjs.sendForm('service_7jl8a9m', 'template_iwrb1ra', this)
+    emailjs.sendForm('service_07kzm4o', 'template_iwrb1ra', this)
         .then(function(response) {
             console.log('SUCCESS!', response.status, response.text);
             
