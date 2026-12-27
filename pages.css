@@ -1,0 +1,138 @@
+/* Battle Nepal pages. Colours and font match lamichhaneanjan.com.np */
+:root {
+  --bg: #0a0a0a;
+  --text: #fff;
+  --soft: #c9d1d1;
+  --accent: rgb(0, 182, 182);
+  --line: rgba(255, 255, 255, 0.12);
+  --card: rgba(255, 255, 255, 0.04);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Ubuntu, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.wrap { width: min(100% - 2rem, 62rem); margin-inline: auto; }
+
+a { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+img { display: block; max-width: 100%; height: auto; }
+
+/* menu */
+.site-nav { border-bottom: 1px solid var(--line); }
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.site-nav a {
+  display: inline-block;
+  padding: 0.85rem 0;
+  color: var(--text);
+  text-decoration: none;
+}
+.site-nav a:hover { color: var(--accent); }
+
+/* headings */
+h1, h2 { color: var(--accent); font-weight: 700; line-height: 1.15; }
+h1 { font-size: clamp(2.4rem, 9vw, 4.5rem); margin: 0 0 0.75rem; }
+h2 { font-size: clamp(1.6rem, 5vw, 2.1rem); margin: 0 0 1rem; }
+h3 { font-size: 1.15rem; margin: 1.75rem 0 0.4rem; }
+p { margin: 0 0 1rem; }
+
+section { padding: 3rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+
+/* top of page */
+.hero { text-align: center; }
+.tagline { font-size: clamp(1.15rem, 3.5vw, 1.45rem); color: var(--soft); }
+
+.btn {
+  display: inline-block;
+  padding: 0.9rem 2.5rem;
+  background: transparent;
+  border: 2px solid var(--accent);
+  border-radius: 15px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+.btn:hover { background: var(--accent); color: var(--bg); }
+.btn-play { margin-top: 0.75rem; background: var(--accent); color: var(--bg); }
+.btn-play:hover { background: #2fd6d6; }
+.note { margin-top: 0.75rem; font-size: 0.95rem; color: var(--soft); }
+
+/* screenshots */
+.shots { display: grid; gap: 1.5rem; }
+figure { margin: 0; }
+figure img { width: 100%; border: 1px solid var(--line); border-radius: 10px; }
+figcaption { margin-top: 0.5rem; font-size: 0.95rem; color: var(--soft); }
+@media (min-width: 46rem) {
+  .shots { grid-template-columns: 1fr 1fr; align-items: start; }
+  .shots figure:first-child { grid-column: 1 / -1; }
+}
+
+/* controls table */
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.75rem 0.55rem 0; border-bottom: 1px solid var(--line); }
+th { width: 40%; font-weight: 500; }
+kbd {
+  font: inherit;
+  font-size: 0.9em;
+  padding: 0.05em 0.45em;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--card);
+  white-space: nowrap;
+}
+
+/* feature cards */
+.cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 15px; padding: 1.25rem; }
+.card h3 { margin-top: 0; color: var(--accent); }
+.card p { margin: 0; }
+
+/* FAQ */
+details { border-bottom: 1px solid var(--line); padding: 0.8rem 0; }
+summary { cursor: pointer; font-weight: 500; }
+details p { margin: 0.6rem 0 0; color: var(--soft); }
+
+
+footer { padding: 2rem 0 3rem; font-size: 0.95rem; color: var(--soft); }
+
+.site-nav a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+
+caption { text-align: left; }
+figure a { display: block; cursor: zoom-in; }
+figure a:focus-visible img { outline: 3px solid var(--text); outline-offset: 3px; }
+
+/* guide pages */
+.page-head { padding: 2.5rem 0 1.5rem; }
+h1.page-title { font-size: clamp(2rem, 7vw, 3rem); }
+.mission { background: var(--card); border: 1px solid var(--line); border-radius: 15px; padding: 1.25rem; margin-bottom: 1rem; scroll-margin-top: 1rem; }
+.mission h3 { margin: 0 0 0.5rem; color: var(--accent); }
+.mission p { margin: 0 0 0.4rem; }
+.facts { color: var(--soft); font-size: 0.95rem; }
+.data th { width: auto; }
+.scroll { overflow-x: auto; }
+
+/* tip not yet checked by playing: remove each tag once tested */
+.check { display: inline-block; margin-left: 0.4rem; padding: 0 0.45rem; border: 1px dashed #f0c069; border-radius: 5px; color: #f0c069; font-size: 0.75rem; white-space: nowrap; }
+
+.foot-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; padding: 0; list-style: none; }
+.foot-links a { display: inline-block; padding: 0.35rem 0; }

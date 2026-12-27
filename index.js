@@ -55,7 +55,7 @@ document.querySelector('.read-more').addEventListener('click', function () {
 });
 
 const options = {
-    strings: ['ASP .Net Developer', '.Net MAUI Developer', 'C# Developer', 'Full Stack Developer'],
+    strings: ['an ASP .Net Developer', 'a .Net MAUI Developer', 'a C# Developer', 'a Full Stack Developer'],
     typeSpeed: 100,
     backSpeed: 100,
     loop: true,

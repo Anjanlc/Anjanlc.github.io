@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
     <title>Anjan Lamichhane - Portfolio</title>
+    <meta name="description" content="Portfolio of Anjan Lamichhane, a C# .NET developer in Kathmandu, Nepal: web, mobile and desktop projects, and the Battle Nepal game.">
+    <link rel="canonical" href="https://lamichhaneanjan.com.np/">
     <link rel="icon" href="logoa.png">
 </head>
 <body>
@@ -21,7 +23,7 @@
 
     <div class="header">
         <div class="logo">
-            <a href="#"><img src="logoa.png" alt="Logo" width="50px"></a>
+            <a href="#home"><img src="logoa.png" alt="Logo" width="50px"></a>
         </div>
         <nav>
             <ul>
@@ -31,6 +33,7 @@
                 <li><a href="#services">Services</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a href="battle-nepal/articles/">Articles</a></li>
             </ul>
             <div class="bar">
                 <i class="open fa-solid fa-bars"></i>
@@ -45,7 +48,7 @@
                 <div class="status-badge">● AVAILABLE FOR HIRE</div>
                 <span>Hello, I'm</span><br>
                 <h1>Anjan Lamichhane</h1>
-                <h3>I'm a <span class="typing1"></span><span class="cursor">|</span></h3>
+                <h3>I'm <span class="typing1"></span><span class="cursor">|</span></h3>
                 <div class="buttons">
                     <button class="btn magnetic"><a href="#contact">Contact me</a></button>
                 </div>
@@ -64,7 +67,7 @@
                     <img src="anjan.JPG" alt="Anjan">
                 </div>
                 <div class="aboutText">
-                    <h2>Hello, I'm Anjan & I'm a <span class="typing2"></span><span class="cursor">|</span></h2>
+                    <h2>Hello, I'm Anjan & I'm <span class="typing2"></span><span class="cursor">|</span></h2>
                     <p>I'm Anjan Lamichhane, a passionate C# .NET developer based in Kathmandu, Nepal. 
                         With a strong foundation in computer engineering, I specialize in developing 
                         high-quality software solutions. At Katmatics Solution, I focus on ASP .NET for 
@@ -98,6 +101,18 @@
             </div>
 
             <div class="projects-container">
+                <div class="project-box" data-category="web">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <a href="battle-nepal/"><img src="battle-nepal-game.webp" alt="Battle Nepal: the hero fighting the giant robot in front of a stupa with prayer flags"></a>
+                        </div>
+                        <div class="project-text">
+                            <h3>Battle Nepal: Robo Attack</h3>
+                            <p>A 3D open world browser game set in Nepal, with 25 missions across Kathmandu, Chitwan and Pokhara, in English or Nepali. I chose the ideas, places, missions and name and tested each version; Claude, an AI assistant, wrote the code.</p>
+                            <p><a class="project-link" href="battle-nepal/">Play Battle Nepal</a></p>
+                        </div>
+                    </div>
+                </div>
                 <div class="project-box" data-category="web">
                     <div class="project-card">
                         <div class="project-image">
@@ -161,6 +176,19 @@
                         <div class="project-text">
                             <h3>GastroPlus Clinic Website</h3>
                             <p>I designed and developed a website for GastroPlus, a clinic specializing in gastroenterology services. The website provides essential information about the clinic, including doctor profiles, services, patient resources, and appointment scheduling. It is built with a user-friendly interface to ensure patients can easily access the information they need.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Verdant Pod: never place an ad beside this card. -->
+                <div class="project-box" data-category="hardware">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="verdant-pod-icon.svg" alt="Sprout icon">
+                        </div>
+                        <div class="project-text">
+                            <h3>Verdant Pod (early prototype)</h3>
+                            <p>An open-source smart indoor garden I am designing for small homes. It will use an ESP32 controller with automated LED lighting, water circulation, nutrient dosing and sensors. It is at an early proof-of-concept stage and is not a finished product. I am raising money for the prototype parts on GoFundMe.</p>
+                            <p><a class="project-link" href="https://gofund.me/a8b4da774" target="_blank" rel="noopener">See the Verdant Pod fundraiser on GoFundMe</a></p>
                         </div>
                     </div>
                 </div>
@@ -324,9 +352,19 @@
         </div>
     </div>
 
+    <nav class="footer-links" aria-label="More pages">
+        <a href="about/">About</a>
+        <a href="contact/">Contact</a>
+        <a href="privacy-policy/">Privacy Policy</a>
+        <a href="battle-nepal/how-to-play/">How to play</a>
+        <a href="battle-nepal/missions/">Missions</a>
+        <a href="battle-nepal/tips/">Tips</a>
+        <a href="battle-nepal/articles/">Articles</a>
+    </nav>
+
     <div class="footer">
         <div class="copy">
-            Copyright &copy; 2023         
+            Copyright &copy; <span id="year">2026</span>         
         </div>
         <div class="name">
             Anjan Lamichhane 
@@ -346,7 +384,7 @@
     </div>
 
     <div class="topBtn">
-        <a href="#"><i class="fa-solid fa-angle-up"></i></a>
+        <a href="#home" aria-label="Back to top"><i class="fa-solid fa-angle-up"></i></a>
     </div>
 
     <!-- Scripts -->
@@ -361,5 +399,6 @@
         })();
     </script>
     <script src="index.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

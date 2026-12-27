@@ -1380,3 +1380,9 @@ nav ul li:hover a {
         font-size: 14px;
     }
 }
+
+/* links to the other pages, and the game project link */
+.footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; padding: 16px 20px; position: relative; z-index: 15; }
+.footer-links a, .project-link { color: rgba(0, 182, 182, 1); }
+.footer-links a { text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
